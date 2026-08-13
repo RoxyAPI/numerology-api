@@ -23,7 +23,7 @@ The RoxyAPI numerology endpoint calculates the Life Path number, the single most
 | Numbers | Life Path, Expression, Soul Urge, Personality, Personal Year, Compatibility, and more |
 | MCP server | `https://roxyapi.com/mcp/numerology` (Streamable HTTP, no local setup) |
 | SDKs | TypeScript on npm `@roxyapi/sdk`, Python on PyPI `roxy-sdk`, PHP on Packagist `roxyapi/sdk`, C# on NuGet `RoxyApi.Sdk`, Go `github.com/RoxyAPI/sdk-go`, WordPress plugin `roxyapi` |
-| Pricing | One key, flat per call, $39 for 25K calls |
+| Pricing | One key, flat per call, from $39/mo |
 | Licensing | Personal and commercial use, including closed source apps. No AGPL or GPL entanglement. [Full terms](https://roxyapi.com/policy/license) |
 | Last verified | 2026-Q3 |
 
