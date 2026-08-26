@@ -6,7 +6,7 @@ This repo teaches AI coding agents (Cursor, Claude Code, Aider, Codex, Windsurf,
 - Method: `POST`
 - URL: `https://roxyapi.com/api/v2/numerology/life-path`
 - Auth: `X-API-Key` header
-- Domain: `numerology` (one of 12+ in the RoxyAPI catalog)
+- Domain: `numerology` (one of 14+ in the RoxyAPI catalog)
 - Operation ID: `calculateLifePath` matches the SDK method name in camelCase
 - MCP tool: `post_numerology_life_path` on `https://roxyapi.com/mcp/numerology`
 
